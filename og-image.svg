@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <!-- Background -->
+  <rect width="1200" height="630" fill="#050505"/>
+  
+  <!-- Subtle noise texture effect -->
+  <defs>
+    <filter id="noise">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="4" seed="2"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feBlend mode="multiply" in="SourceGraphic"/>
+    </filter>
+    
+    <!-- Gradient for fingerprint ridges -->
+    <radialGradient id="fingerprintGrad" cx="50%" cy="50%">
+      <stop offset="0%" style="stop-color:#666;stop-opacity:0.8"/>
+      <stop offset="100%" style="stop-color:#333;stop-opacity:0.3"/>
+    </radialGradient>
+  </defs>
+  
+  <!-- Main fingerprint visualization (stylized) -->
+  <g opacity="0.4">
+    <!-- Concentric fingerprint-like patterns -->
+    <ellipse cx="600" cy="315" rx="200" ry="240" fill="none" stroke="url(#fingerprintGrad)" stroke-width="3"/>
+    <ellipse cx="600" cy="315" rx="175" ry="210" fill="none" stroke="url(#fingerprintGrad)" stroke-width="3"/>
+    <ellipse cx="600" cy="315" rx="150" ry="180" fill="none" stroke="url(#fingerprintGrad)" stroke-width="3"/>
+    <ellipse cx="600" cy="315" rx="125" ry="150" fill="none" stroke="url(#fingerprintGrad)" stroke-width="3"/>
+    <ellipse cx="600" cy="315" rx="100" ry="120" fill="none" stroke="url(#fingerprintGrad)" stroke-width="3"/>
+    <ellipse cx="600" cy="315" rx="75" ry="90" fill="none" stroke="url(#fingerprintGrad)" stroke-width="3"/>
+    <ellipse cx="600" cy="315" rx="50" ry="60" fill="none" stroke="url(#fingerprintGrad)" stroke-width="3"/>
+  </g>
+  
+  <!-- Smudge marks (simulating multiple touches) -->
+  <g opacity="0.2">
+    <ellipse cx="350" cy="200" rx="60" ry="80" fill="#a6806a" transform="rotate(-25 350 200)"/>
+    <ellipse cx="850" cy="250" rx="70" ry="90" fill="#888" transform="rotate(15 850 250)"/>
+    <ellipse cx="450" cy="450" rx="55" ry="75" fill="#666" transform="rotate(-40 450 450)"/>
+    <ellipse cx="750" cy="480" rx="65" ry="85" fill="#777" transform="rotate(30 750 480)"/>
+  </g>
+  
+  <!-- Overlay box for title -->
+  <rect x="250" y="180" width="700" height="270" fill="none" stroke="#333" stroke-width="1" opacity="0.5"/>
+  
+  <!-- Title -->
+  <text x="600" y="290" font-family="Arial, sans-serif" font-size="90" font-weight="300" fill="#888" text-anchor="middle" letter-spacing="8">
+    fingerprint
+  </text>
+  
+  <!-- Domain extension -->
+  <text x="600" y="350" font-family="Arial, sans-serif" font-size="32" fill="#555" text-anchor="middle" letter-spacing="4">
+    .im
+  </text>
+  
+  <!-- Subtitle -->
+  <text x="600" y="390" font-family="monospace" font-size="18" fill="#444" text-anchor="middle" letter-spacing="2">
+    THE GLOBAL SMUDGE
+  </text>
+  
+  <!-- Footer credit -->
+  <text x="600" y="580" font-family="monospace" font-size="16" fill="#333" text-anchor="middle">
+    a digital monument by unearth heritage foundry
+  </text>
+</svg>
